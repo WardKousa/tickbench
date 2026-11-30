@@ -1,0 +1,20 @@
+{
+  "run_at_utc": "2026-11-30T18:01:38+00:00",
+  "os": "Windows-11-10.0.26200-SP0",
+  "cpu": "Intel64 Family 6 Model 170 Stepping 4, GenuineIntel",
+  "logical_cpus": 22,
+  "ram_total_gb": 15.4,
+  "ram_free_at_start_gb": 1.8,
+  "python": "3.12.3",
+  "versions": {
+    "duckdb": "2.0.1",
+    "polars": "2.2.0"
+  },
+  "scale": "small",
+  "layout": "shuffled",
+  "trades": 1000000,
+  "threads": 4,
+  "reps": 7,
+  "warmup": 1,
+  "order_seed": 0
+}

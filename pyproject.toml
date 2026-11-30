@@ -1,0 +1,12 @@
+[project]
+name = "tickbench"
+version = "0.1.0"
+description = "Reproducible comparison of columnar engines on tick data"
+requires-python = ">=3.12"
+dependencies = ["duckdb", "polars", "pyarrow", "numpy", "psutil", "matplotlib"]
+
+[dependency-groups]
+dev = ["pytest"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
